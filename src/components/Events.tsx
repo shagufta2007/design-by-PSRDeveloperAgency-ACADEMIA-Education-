@@ -5,7 +5,7 @@ const events = [
   { title: 'Annual Sports Day', date: 'Oct 15, 2025', time: '09:00 AM', location: 'School Sports Complex', category: 'Sports', image: '/AnnualSportsDay.jpg' },
   { title: 'Science Exhibition', date: 'Nov 10, 2025', time: '10:30 AM', location: 'Main Hall', category: 'Academic', image: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80' },
   { title: 'Winter Music Concert', date: 'Dec 05, 2025', time: '06:00 PM', location: 'Auditorium', category: 'Arts', image: '/WinterMusicConcert.jpg' },
-  { title: 'Parent-Teacher Meet', date: 'Jan 12, 2026', time: '02:00 PM', location: 'Conference Room', category: 'Community', image: '/public/Parent-TeacherMeet.jpg' },
+  { title: 'Parent-Teacher Meet', date: 'Jan 12, 2026', time: '02:00 PM', location: 'Conference Room', category: 'Community', image: '/Parent-TeacherMeet.jpg' },
 ];
 
 export default function Events() {
